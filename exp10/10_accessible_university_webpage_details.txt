@@ -32,17 +32,3 @@ DESCRIPTION OF THE CODE / PROCEDURE
 Chitkara University page with accessible navigation, an image with alt text,
 and a registration form whose fields all have labels connected by for/id.
 
-USE / APPLICATIONS
-------------------
-Government/education/corporate sites that must follow accessibility guidelines
-(WCAG).
-
-HOW TO RUN / NOTES
-------------------
-Keep Punjab.jpg in the same folder for the image. Test by navigating with the
-Tab key.
-
-CONCLUSION
-----------
-An accessible webpage with proper labels, alt text and keyboard-friendly
-structure was created.
