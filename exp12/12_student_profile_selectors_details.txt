@@ -32,16 +32,3 @@ A centred profile card with photo, name, course, personal details (roll no,
 university, email), hobbies, an external link styled red by the attribute
 selector and a Contact button.
 
-USE / APPLICATIONS
-------------------
-Writing clean, targeted CSS in real projects and understanding why a style is
-or is not applied.
-
-HOW TO RUN / NOTES
-------------------
-Keep photo.png in the same folder for the profile picture.
-
-CONCLUSION
-----------
-All major CSS selectors, specificity and inheritance were demonstrated in one
-page.
