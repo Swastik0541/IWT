@@ -29,15 +29,3 @@ DESCRIPTION OF THE CODE / PROCEDURE
 A 320px wide Student Laptop card with an emoji image area, title, description,
 price and a View Details button.
 
-USE / APPLICATIONS
-------------------
-E-commerce product listings, pricing cards, profile cards.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-A product card was designed and the box model and box-sizing were
-demonstrated.
