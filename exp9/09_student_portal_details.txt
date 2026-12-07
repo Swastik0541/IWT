@@ -32,13 +32,6 @@ DESCRIPTION OF THE CODE / PROCEDURE
 Dashboard with a welcome section (name, roll number, semester, attendance), a
 course table and a Helpdesk & Feedback form.
 
-USE / APPLICATIONS
-------------------
-University portals, ERP / LMS dashboards, helpdesk pages.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
 
 CONCLUSION
 ----------
