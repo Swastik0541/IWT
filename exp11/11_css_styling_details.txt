@@ -32,14 +32,3 @@ Engineering College page with a grey centred container, purple heading, About
 Us text and a styled button. This file uses internal CSS; the same rules can
 be moved into a .css file for external CSS.
 
-USE / APPLICATIONS
-------------------
-Every website; separating style from content makes sites easier to maintain.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
-CONCLUSION
-----------
-Selectors, colours, units and typography were applied using CSS.
