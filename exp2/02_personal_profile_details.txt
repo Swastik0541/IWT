@@ -32,14 +32,6 @@ The page has sections for Personal Profile, Academic Information (10th and
 12th), Currently Pursuing Degree, About Me (formatted text) and Useful Links
 (external hyperlinks).
 
-USE / APPLICATIONS
-------------------
-Basis of every website; personal portfolio / resume pages.
-
-HOW TO RUN / NOTES
-------------------
-Open the .html file in any browser.
-
 CONCLUSION
 ----------
 A basic HTML5 personal profile page was created using the core document
