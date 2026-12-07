@@ -31,13 +31,7 @@ DESCRIPTION OF THE CODE / PROCEDURE
 College Food Corner page with four item cards (Pizza, Burger, Sandwich, Cold
 Coffee) that sit in a row on wide screens and wrap on smaller screens.
 
-USE / APPLICATIONS
-------------------
-Menus, product catalogues, navigation bars, card layouts, centring content.
 
-HOW TO RUN / NOTES
-------------------
-Resize the browser window to see the cards wrap.
 
 CONCLUSION
 ----------
