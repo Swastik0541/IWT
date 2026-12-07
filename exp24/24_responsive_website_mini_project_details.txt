@@ -30,15 +30,7 @@ DESCRIPTION OF THE CODE / PROCEDURE
 College Connect website with a navbar, hero section, About Us, Our Features
 (Courses, Campus, Support), Contact Us form and a footer.
 
-USE / APPLICATIONS
-------------------
-Real college/company/portfolio websites; final project of the IWT course.
 
-HOW TO RUN / NOTES
-------------------
-Needs an internet connection for Bootstrap CDN.
-
-CONCLUSION
 ----------
 A complete responsive website was developed by combining HTML5, CSS3 and
 Bootstrap.
